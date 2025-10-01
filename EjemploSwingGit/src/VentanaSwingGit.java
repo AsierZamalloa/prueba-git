@@ -1,4 +1,7 @@
 import javax.swing.JFrame;
+import javax.swing.JMenu;
+import javax.swing.JMenuBar;
+import javax.swing.JMenuItem;
 
 public class VentanaSwingGit extends JFrame{
 	private static final long serialVersionUID = 1L;
@@ -7,7 +10,28 @@ public class VentanaSwingGit extends JFrame{
 		setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		setTitle("Ejemplo Swing + Git");
 		setSize(640, 480);
-		setLocationRelativeTo(rootPane);
+		setLocationRelativeTo(null);
+		
+		JMenuBar barraMenu = new JMenuBar();
+		setJMenuBar(barraMenu);
+		
+		JMenu menuFichero = new JMenu("Fichero");
+		barraMenu.add(menuFichero);
+		
+		JMenuItem itemMostrar = new JMenuItem("Mostrar");
+		menuFichero.add(itemMostrar);
+		
+		JMenuItem itemLimpiar = new JMenuItem("Mostrar");
+		menuFichero.add(itemLimpiar);
+		
+		JMenuItem itemSalir = new JMenuItem("Mostrar");
+		menuFichero.add(itemSalir);
+		
+		setVisible(true);
+	}
+	
+	public static void main(String[] args) {
+		new VentanaSwingGit();
 	}
 
 }
