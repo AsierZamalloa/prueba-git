@@ -1,7 +1,11 @@
+import java.awt.BorderLayout;
+
 import javax.swing.JFrame;
 import javax.swing.JMenu;
 import javax.swing.JMenuBar;
 import javax.swing.JMenuItem;
+import javax.swing.JPanel;
+import javax.swing.JTabbedPane;
 
 public class VentanaSwingGit extends JFrame{
 	private static final long serialVersionUID = 1L;
@@ -26,6 +30,13 @@ public class VentanaSwingGit extends JFrame{
 		
 		JMenuItem itemSalir = new JMenuItem("Mostrar");
 		menuFichero.add(itemSalir);
+		
+		JTabbedPane panelTabs = new JTabbedPane();
+		add(panelTabs, BorderLayout.CENTER);
+		
+		panelTabs.addTab("DatosPersonales", new JPanel());
+		panelTabs.addTab("Preferencias", new JPanel());
+		panelTabs.addTab("Comentarios", new JPanel());
 		
 		setVisible(true);
 	}
